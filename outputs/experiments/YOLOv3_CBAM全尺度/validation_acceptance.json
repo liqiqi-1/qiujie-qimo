@@ -1,0 +1,25 @@
+{
+  "variant": "cbam",
+  "split": "val",
+  "baseline_checkpoint": "D:\\Desktop\\飞书文档\\邱杰期末作业\\训练结果\\YOLOv3基准模型\\weights\\best.pt",
+  "candidate_checkpoint": "D:\\Desktop\\飞书文档\\邱杰期末作业\\训练结果\\YOLOv3_CBAM全尺度\\weights\\best.pt",
+  "baseline": {
+    "precision": 0.9611210420788021,
+    "recall": 0.9657465183576367,
+    "map50": 0.961269317151898,
+    "map50_95": 0.8219922555699044
+  },
+  "candidate": {
+    "precision": 0.9575932200029662,
+    "recall": 0.9589785363289064,
+    "map50": 0.9594522339572207,
+    "map50_95": 0.8213450559098943
+  },
+  "gain": {
+    "map50": -0.001817083194677327,
+    "map50_95": -0.0006471996600101448
+  },
+  "acceptance_rule": "candidate map50-95 > baseline and candidate map50 >= baseline",
+  "passed": false,
+  "status": "候选模型保留，结果低于基线"
+}

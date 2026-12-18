@@ -1,0 +1,11 @@
+# Install PyTorch and torchvision with matching CUDA 12.8 wheels before this file.
+# The validated environment uses torch 2.7.0+cu128 and torchvision 0.22.0+cu128.
+ultralytics==8.4.236
+numpy==1.26.4
+Pillow==11.3.0
+PyYAML==6.0.3
+pycocotools==2.0.11
+matplotlib==3.9.4
+python-docx==1.2.0
+onnx==1.19.1
+onnxruntime-gpu==1.19.2

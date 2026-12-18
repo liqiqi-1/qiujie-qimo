@@ -1,0 +1,16 @@
+path: D:/Desktop/飞书文档/邱杰期末作业/data/processed
+train: images/train
+val: images/val
+test: images/test
+nc: 10
+names:
+  0: 1级能耗
+  1: 2级能耗
+  2: 3级能耗
+  3: 4级能耗
+  4: 5级能耗
+  5: 破损
+  6: 位置偏差
+  7: 污渍
+  8: 褶皱
+  9: 正常

@@ -1,0 +1,67 @@
+weights: D:\Desktop\飞书文档\邱杰期末作业\yolov3.pt
+cfg: D:\Desktop\飞书文档\邱杰期末作业\YOLOv3官方源码\models\yolov3.yaml
+data: D:\Desktop\飞书文档\邱杰期末作业\划分后数据集\dataset.yaml
+hyp:
+  anchor_t: 4.0
+  box: 0.05
+  cls: 0.5
+  cls_pw: 1.0
+  copy_paste: 0.0
+  degrees: 5.0
+  fl_gamma: 0.0
+  fliplr: 0.0
+  flipud: 0.0
+  hsv_h: 0.0
+  hsv_s: 0.0
+  hsv_v: 0.0
+  iou_t: 0.2
+  lr0: 0.01
+  lrf: 0.01
+  mixup: 0.0
+  momentum: 0.937
+  mosaic: 0.0
+  obj: 1.0
+  obj_pw: 1.0
+  perspective: 0.0
+  scale: 0.2
+  shear: 0.0
+  translate: 0.05
+  warmup_bias_lr: 0.1
+  warmup_epochs: 3.0
+  warmup_momentum: 0.8
+  weight_decay: 0.0005
+epochs: 50
+batch_size: 2
+imgsz: 640
+rect: false
+resume: false
+nosave: false
+noval: false
+noautoanchor: false
+noplots: false
+evolve: null
+bucket: ""
+cache: null
+image_weights: false
+device: "0"
+multi_scale: false
+single_cls: false
+optimizer: SGD
+sync_bn: false
+workers: 0
+project: D:\Desktop\飞书文档\邱杰期末作业\训练结果
+name: YOLOv3_几何增强
+exist_ok: false
+quad: false
+cos_lr: false
+label_smoothing: 0.0
+patience: 0
+freeze:
+- 0
+save_period: -1
+seed: 20261212
+local_rank: -1
+entity: null
+upload_dataset: false
+bbox_interval: -1
+save_dir: D:\Desktop\飞书文档\邱杰期末作业\训练结果\YOLOv3_几何增强

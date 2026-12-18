@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="运行_最终测试" type="PythonConfigurationType" factoryName="Python">
+    <module name="邱杰期末作业" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/运行_最终测试.py" />
+    <option name="PARAMETERS" value="" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="ADD_CONTENT_ROOTS" value="true" />
+    <option name="ADD_SOURCE_ROOTS" value="true" />
+    <method v="2" />
+  </configuration>
+</component>
